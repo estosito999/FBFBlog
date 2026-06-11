@@ -80,3 +80,18 @@ test("la documentación fusionada incluye marco teórico y objetos", async ({ pa
   await expect(page.locator(".dictionary-sheet")).toHaveCount(8);
   await expect(page.locator("#relaciones-clases .relationship-sheet")).toHaveCount(1);
 });
+
+test("multimedia muestra el video compartido desde Google Drive", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Multimedia", exact: true }).click();
+
+  await expect(page.locator("#media")).toBeVisible();
+  await expect(page.locator("#media iframe")).toHaveAttribute(
+    "src",
+    "https://drive.google.com/file/d/1iV-CqoQL7ZnHcEf84qnNchmaU4l_a1nn/preview"
+  );
+  await expect(page.getByRole("link", { name: /Abrir en Drive/i })).toHaveAttribute(
+    "href",
+    /1iV-CqoQL7ZnHcEf84qnNchmaU4l_a1nn/
+  );
+});
