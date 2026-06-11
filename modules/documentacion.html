@@ -1,0 +1,470 @@
+        <section class="page" id="theory" data-title="Marco Teórico">
+          <div class="page-intro documentation-intro">
+            <div>
+              <div class="eyebrow"><span></span> Sección I · TicketFBF</div>
+              <h1>Marco Teórico</h1>
+            </div>
+            <div class="documentation-intro-side">
+              <p>Contexto institucional, problema, objetivos, metodología y planificación del Sistema Integral de Gestión y Venta de Boletos.</p>
+              <a class="button button-secondary" href="assets/documents/proyecto-analisis-diseno-ticketfbf.pdf" target="_blank">Abrir PDF base <svg class="icon"><use href="#icon-external"></use></svg></a>
+            </div>
+          </div>
+
+          <div class="documentation-summary">
+            <div><strong>TicketFBF</strong><span>Gestión integral de boletos</span></div>
+            <div><strong>8</strong><span>Apartados teóricos</span></div>
+            <div><strong>25</strong><span>Acontecimientos</span></div>
+            <div><strong>6</strong><span>Procesos DFD</span></div>
+          </div>
+
+          <article class="doc-chapter" id="introduccion">
+            <div class="doc-chapter-number">1.1</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Contexto general</span>
+              <h2>Introducción</h2>
+              <p>Ante la masificación de los eventos deportivos y la alta demanda de aficionados, las instituciones deportivas necesitan utilizar tecnología para gestionar mejor sus eventos. En el caso de la Federación Boliviana de Fútbol, el reto principal se relaciona con la venta segura de boletos, el control de aforo y la trazabilidad de los asistentes.</p>
+              <p>El proyecto plantea el análisis y diseño de un sistema web integral que permita centralizar el control operativo, disminuir colapsos virtuales, reducir la reventa ilegal y mejorar la experiencia del hincha mediante boletos digitales nominativos, validación de ingreso y reportes.</p>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="antecedentes">
+            <div class="doc-chapter-number">1.2</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Origen y situación actual</span>
+              <h2>Antecedentes</h2>
+              <p>La Federación Boliviana de Fútbol nació el 12 de septiembre de 1925 en Cochabamba y se afilió a la CONMEBOL y a la FIFA en 1926. Con el crecimiento del fútbol boliviano y la asistencia masiva a eventos, la gestión de entradas se volvió un proceso crítico.</p>
+              <p>Actualmente, la comercialización se realiza de forma fragmentada y con apoyo de plataformas externas. Esta dependencia limita la captura directa de datos, dificulta el control de reventa y reduce la capacidad institucional para generar análisis instantáneos de ventas, asistencia y comportamiento del público.</p>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="planteamiento-problema">
+            <div class="doc-chapter-number">1.3</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Situación problemática</span>
+              <h2>Planteamiento del problema</h2>
+              <p>La FBF enfrenta dificultades en la gestión y comercialización de entradas para eventos de alta convocatoria. El uso de plataformas tercerizadas y venta física tradicional provoca fragmentación operativa, fallas en registros de compra, colapsos en picos de demanda y pérdida de control sobre la base de datos de aficionados.</p>
+              <div class="problem-effects">
+                <span>Reventa ilegal y especulación</span>
+                <span>Pérdida de ingresos por comisiones</span>
+                <span>Falta de trazabilidad</span>
+                <span>Riesgos de seguridad</span>
+                <span>Decisiones sin datos centralizados</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="arbol-problema">
+            <div class="doc-chapter-number">1.4</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Causas y consecuencias</span>
+              <h2>Árbol de problema</h2>
+              <p>El árbol organiza la problemática en causas, problema central y consecuencias. Las causas se relacionan con infraestructura tecnológica insuficiente, falta de verificación de identidad, ausencia de mecanismos anti-reventa y dependencia administrativa fragmentada.</p>
+              <figure class="documentation-figure" data-media-path="assets/images/diagrams/arbol-problemas.png" data-media-title="Árbol de problemas TicketFBF" data-media-type="Diagrama">
+                <img src="assets/images/diagrams/arbol-problemas.png" alt="Árbol de problemas del sistema TicketFBF" loading="lazy">
+                <figcaption>Árbol de problemas: causas, problema central y efectos.</figcaption>
+                <button class="media-open" aria-label="Ampliar árbol de problemas"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+              </figure>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="formulacion-problema">
+            <div class="doc-chapter-number">1.5</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Pregunta central</span>
+              <h2>Formulación del problema</h2>
+              <blockquote class="research-question">¿De qué manera el diseño e implementación de un sistema web integral de gestión, administración y venta de boletos contribuirá a solucionar los problemas de colapso de la plataforma digital, la reventa ilegal de entradas y el incumplimiento de normativas de seguridad en los eventos deportivos de la Federación Boliviana de Fútbol?</blockquote>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="proposito-estudio">
+            <div class="doc-chapter-number">1.6</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Objetivos</span>
+              <h2>Propósito del estudio</h2>
+              <div class="objective-main">
+                <strong>Objetivo general</strong>
+                <p>Diseñar un sistema propio de gestión, administración y venta de boletos para la FBF, centralizando el control operativo, garantizando trazabilidad y nominatividad de boletos, mejorando la experiencia del espectador y cumpliendo estándares de seguridad.</p>
+              </div>
+              <div class="objective-grid">
+                <span>Modelar procesos de negocio actuales y requeridos.</span>
+                <span>Definir actores y requisitos funcionales y no funcionales.</span>
+                <span>Diseñar DFD y representación UML.</span>
+                <span>Establecer emisión nominativa y validación electrónica.</span>
+                <span>Generar reportes analíticos para decisiones estratégicas.</span>
+                <span>Proponer una arquitectura segura y escalable.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="metodologia">
+            <div class="doc-chapter-number">1.7</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Métodos e instrumentos</span>
+              <h2>Metodología</h2>
+              <div class="method-grid">
+                <div><strong>Tipo de investigación</strong><p>Investigación aplicada de tipo descriptivo y propositivo, orientada al análisis y diseño de sistemas de información.</p></div>
+                <div><strong>Herramientas de modelado</strong><p>DFD de contexto, nivel 1 y nivel 2; diccionario de datos; UML con casos de uso, clases, secuencia, estados y paquetes.</p></div>
+                <div><strong>Alcance</strong><p>Incluye análisis y diseño conceptual. No incluye codificación, integración real con pasarelas, despliegue ni pruebas productivas.</p></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="planificacion">
+            <div class="doc-chapter-number">1.8</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Cronograma</span>
+              <h2>Planificación de actividades</h2>
+              <p>Planificación de actividades de generalidades, marco teórico, análisis estructurado, análisis orientado a objetos y cierre del proyecto.</p>
+              <div class="planning-grid">
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/cronograma-1.png" data-media-title="Cronograma TicketFBF · Parte 1" data-media-type="Planificación">
+                  <img src="assets/images/diagrams/cronograma-1.png" alt="Primera parte del cronograma TicketFBF" loading="lazy">
+                  <figcaption>Generalidades, marco teórico y análisis estructurado.</figcaption>
+                  <button class="media-open" aria-label="Ampliar cronograma parte 1"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/cronograma-2.png" data-media-title="Cronograma TicketFBF · Parte 2" data-media-type="Planificación">
+                  <img src="assets/images/diagrams/cronograma-2.png" alt="Segunda parte del cronograma TicketFBF" loading="lazy">
+                  <figcaption>Análisis orientado a objetos y cierre del proyecto.</figcaption>
+                  <button class="media-open" aria-label="Ampliar cronograma parte 2"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="page" id="analysis" data-title="Análisis Estructurado">
+          <div class="page-intro documentation-intro">
+            <div>
+              <div class="eyebrow"><span></span> Sección II · TicketFBF</div>
+              <h1>Análisis Estructurado</h1>
+            </div>
+            <div class="documentation-intro-side">
+              <p>Modelo ambiental y modelo de comportamiento construidos con Diagramas de Flujo de Datos para comprender entidades, procesos, almacenes y flujos de información.</p>
+              <button class="button button-secondary" data-go="library">Ver diagramas <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+            </div>
+          </div>
+
+          <section class="analysis-model" id="modelo-ambiental">
+            <header class="analysis-model-header">
+              <div class="model-number">2.1</div>
+              <div>
+                <span class="document-label">Relación con el entorno</span>
+                <h2>Modelo Ambiental</h2>
+                <p>Define el propósito del sistema TicketFBF y las interacciones que mantiene con sus entidades externas.</p>
+              </div>
+            </header>
+
+            <div class="analysis-topic-grid">
+              <article class="analysis-topic" id="declaracion-propositos">
+                <span class="topic-index">2.1.1</span>
+                <h3>Declaración de Propósitos</h3>
+                <p>El sistema busca facilitar la gestión, administración y venta de boletos para partidos organizados por la FBF, controlando eventos, estadios, sectores, precios, ventas y validación de ingreso.</p>
+                <p>Además, permite que el cliente consulte partidos disponibles, seleccione sector o asiento, realice la compra y reciba su boleto de forma segura.</p>
+                <div class="purpose-list">
+                  <span>Eventos y estadios</span>
+                  <span>Venta nominativa</span>
+                  <span>Validación de ingreso</span>
+                  <span>Control de aforo</span>
+                </div>
+              </article>
+
+              <article class="analysis-topic" id="diagrama-contexto">
+                <span class="topic-index">2.1.2</span>
+                <h3>Diagrama de Contexto</h3>
+                <p>Interacción con administrador, organizador, estadio, cliente, vendedor, pasarela de pago, personal de control y autoridades.</p>
+                <figure class="documentation-figure compact-figure" data-media-path="assets/images/diagrams/modelo-ambiental-contexto.png" data-media-title="Modelo ambiental · Diagrama de contexto" data-media-type="Diagrama">
+                  <img src="assets/images/diagrams/modelo-ambiental-contexto.png" alt="Diagrama de contexto del modelo ambiental TicketFBF" loading="lazy">
+                  <figcaption>Entidades externas y flujos del sistema.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diagrama de contexto"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+              </article>
+
+              <article class="analysis-topic analysis-topic-wide" id="lista-acontecimientos">
+                <span class="topic-index">2.1.3</span>
+                <h3>Lista de Acontecimientos</h3>
+                <p>Veinticinco eventos identificados durante el análisis del ciclo completo de venta y control de boletos.</p>
+                <div class="ticket-events">
+                  <div><span>01</span><strong>Registro de estadio</strong><p>El administrador registra nombre, ubicación, capacidad, sectores, graderías y puertas.</p></div>
+                  <div><span>02</span><strong>Registro de sectores y asientos</strong><p>Se registran sectores, tipos y cupos disponibles.</p></div>
+                  <div><span>03</span><strong>Registro del partido</strong><p>El organizador define equipos, fecha, hora y estadio.</p></div>
+                  <div><span>04</span><strong>Configuración de precios</strong><p>Se definen precios por sector o tipo de entrada.</p></div>
+                  <div><span>05</span><strong>Habilitación de la venta</strong><p>La venta se activa cuando toda la configuración está completa.</p></div>
+                  <div><span>06</span><strong>Consulta de partidos</strong><p>El cliente revisa equipos, fecha, estadio y precios.</p></div>
+                  <div><span>07</span><strong>Selección de boleto</strong><p>El sistema verifica sector, asiento y disponibilidad.</p></div>
+                  <div><span>08</span><strong>Registro del cliente</strong><p>El comprador registra nombre, CI, correo y celular.</p></div>
+                  <div><span>09</span><strong>Confirmación de compra</strong><p>Se genera la orden con detalle y monto total.</p></div>
+                  <div><span>10</span><strong>Proceso de pago</strong><p>La orden se envía a la pasarela para aprobación o rechazo.</p></div>
+                  <div><span>11</span><strong>Pago aprobado</strong><p>Se confirma la venta y se descuenta disponibilidad.</p></div>
+                  <div><span>12</span><strong>Pago rechazado</strong><p>Se cancela la compra y se libera la reserva.</p></div>
+                  <div><span>13</span><strong>Generación del boleto</strong><p>Se crea un boleto con código único o QR.</p></div>
+                  <div><span>14</span><strong>Generación del comprobante</strong><p>Se registran cliente, partido, sector, asiento y pago.</p></div>
+                  <div><span>15</span><strong>Entrega del boleto</strong><p>El cliente descarga, visualiza o recibe el boleto.</p></div>
+                  <div><span>16</span><strong>Venta presencial</strong><p>El vendedor registra ventas en un punto autorizado.</p></div>
+                  <div><span>17</span><strong>Validación del boleto</strong><p>Control de acceso escanea el código y verifica el estado.</p></div>
+                  <div><span>18</span><strong>Ingreso permitido</strong><p>El boleto válido se marca como utilizado.</p></div>
+                  <div><span>19</span><strong>Ingreso rechazado</strong><p>Se rechazan boletos usados, anulados o inexistentes.</p></div>
+                  <div><span>20</span><strong>Anulación de boleto</strong><p>El administrador anula un boleto por solicitud válida.</p></div>
+                  <div><span>21</span><strong>Suspensión del partido</strong><p>Se bloquea la venta y se habilitan devoluciones.</p></div>
+                  <div><span>22</span><strong>Reporte de ventas</strong><p>Se consultan ventas, disponibilidad, anulaciones y recaudación.</p></div>
+                  <div><span>23</span><strong>Reporte de asistencia</strong><p>Se consolidan los boletos utilizados en el ingreso.</p></div>
+                  <div><span>24</span><strong>Consulta de autoridades</strong><p>La FBF consulta ventas, ingresos, asistencia y control.</p></div>
+                  <div><span>25</span><strong>Cierre de venta</strong><p>Finaliza el periodo y se genera el resumen final.</p></div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="analysis-model" id="modelo-comportamiento">
+            <header class="analysis-model-header">
+              <div class="model-number">2.2</div>
+              <div>
+                <span class="document-label">Funcionamiento interno</span>
+                <h2>Modelo de Comportamiento</h2>
+                <p>Describe cómo fluye la información a través del sistema, identificando transformaciones, entidades externas, procesos internos y almacenes de datos.</p>
+              </div>
+            </header>
+
+            <article class="behavior-overview">
+              <div><span>1.1</span><strong>Gestionar eventos</strong><p>Registra y actualiza partidos.</p></div>
+              <div><span>1.2</span><strong>Administrar inventario</strong><p>Controla boletos y disponibilidad.</p></div>
+              <div><span>1.3</span><strong>Gestionar ventas</strong><p>Registra compras digitales y presenciales.</p></div>
+              <div><span>1.4</span><strong>Procesar pagos</strong><p>Confirma o rechaza transacciones.</p></div>
+              <div><span>1.5</span><strong>Validar ingreso</strong><p>Escanea QR y actualiza el aforo.</p></div>
+              <div><span>1.6</span><strong>Generar reportes</strong><p>Consolida ventas y asistencia.</p></div>
+            </article>
+
+            <div class="analysis-topic-grid dfd-grid">
+              <article class="analysis-topic" id="dfd-nivel-0">
+                <span class="topic-index">2.2.1</span>
+                <h3>DFD Nivel 0</h3>
+                <p>Vista general del sistema como proceso central y sus relaciones con espectadores, administrador, taquillero, pasarela de pago, control de acceso y autoridades.</p>
+                <figure class="documentation-figure compact-figure" data-media-path="assets/images/diagrams/dfd-nivel-0.png" data-media-title="DFD Nivel 0" data-media-type="Diagrama de flujo de datos">
+                  <img src="assets/images/diagrams/dfd-nivel-0.png" alt="DFD Nivel 0 del sistema TicketFBF" loading="lazy">
+                  <figcaption>Diagrama de contexto general.</figcaption>
+                  <button class="media-open" aria-label="Ampliar DFD nivel 0"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+              </article>
+
+              <article class="analysis-topic" id="dfd-nivel-1">
+                <span class="topic-index">2.2.2</span>
+                <h3>DFD Nivel 1</h3>
+                <p>Descomposición entre gestión de eventos, inventario, ventas, pagos, validación y reportes, conectando los almacenes de datos.</p>
+                <figure class="documentation-figure compact-figure" data-media-path="assets/images/diagrams/dfd-nivel-1.png" data-media-title="DFD Nivel 1" data-media-type="Diagrama de flujo de datos">
+                  <img src="assets/images/diagrams/dfd-nivel-1.png" alt="DFD Nivel 1 del sistema TicketFBF" loading="lazy">
+                  <figcaption>Seis procesos principales y almacenes.</figcaption>
+                  <button class="media-open" aria-label="Ampliar DFD nivel 1"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+              </article>
+            </div>
+
+            <div class="process-documentation" id="procesos-dfd">
+              <div class="section-heading">
+                <div><span class="document-label">Descomposición de procesos</span><h2>Procesos DFD 1.1 al 1.6</h2></div>
+              </div>
+
+              <article class="process-detail">
+                <div><span>1.1</span><h3>Gestionar partidos y eventos</h3><p>Recibe calendario oficial y modificaciones; valida información, registra partidos, actualiza datos y notifica cambios.</p></div>
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/dfd-proceso-11.png" data-media-title="DFD Proceso 1.1 · Gestionar eventos" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-11.png" alt="DFD proceso 1.1" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.1"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+              <article class="process-detail">
+                <div><span>1.2</span><h3>Administrar inventario de boletos</h3><p>Genera inventario inicial, asigna sectores y categorías, controla disponibilidad, reserva boletos y notifica baja disponibilidad.</p></div>
+                <figure class="documentation-figure portrait-figure" data-media-path="assets/images/diagrams/dfd-proceso-12.png" data-media-title="DFD Proceso 1.2 · Inventario" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-12.png" alt="DFD proceso 1.2" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.2"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+              <article class="process-detail">
+                <div><span>1.3</span><h3>Gestionar ventas de boletos</h3><p>Consulta disponibilidad, verifica restricciones, registra al comprador, genera la orden y confirma o cancela la transacción.</p></div>
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/dfd-proceso-13.png" data-media-title="DFD Proceso 1.3 · Ventas" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-13.png" alt="DFD proceso 1.3" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.3"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+              <article class="process-detail">
+                <div><span>1.4</span><h3>Procesar pagos</h3><p>Valida datos, envía la solicitud a la pasarela, registra la transacción y confirma pagos o gestiona rechazos.</p></div>
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/dfd-proceso-14.png" data-media-title="DFD Proceso 1.4 · Pagos" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-14.png" alt="DFD proceso 1.4" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.4"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+              <article class="process-detail">
+                <div><span>1.5</span><h3>Validar ingreso al estadio</h3><p>Verifica autenticidad y estado del boleto, registra el ingreso, actualiza aforo y gestiona irregularidades.</p></div>
+                <figure class="documentation-figure portrait-figure" data-media-path="assets/images/diagrams/dfd-proceso-15.png" data-media-title="DFD Proceso 1.5 · Validar ingreso" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-15.png" alt="DFD proceso 1.5" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.5"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+              <article class="process-detail">
+                <div><span>1.6</span><h3>Generar reportes y estadísticas</h3><p>Recopila ventas, pagos e ingresos; calcula indicadores y genera reportes operativos, gerenciales y oficiales.</p></div>
+                <figure class="documentation-figure portrait-figure" data-media-path="assets/images/diagrams/dfd-proceso-16.png" data-media-title="DFD Proceso 1.6 · Reportes" data-media-type="Diagrama de flujo de datos"><img src="assets/images/diagrams/dfd-proceso-16.png" alt="DFD proceso 1.6" loading="lazy"><button class="media-open" aria-label="Ampliar proceso 1.6"><svg class="icon"><use href="#icon-zoom"></use></svg></button></figure>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="page" id="objects" data-title="Orientado a Objetos">
+          <div class="page-intro documentation-intro">
+            <div>
+              <div class="eyebrow"><span></span> Sección III · TicketFBF</div>
+              <h1>Orientado a Objetos</h1>
+            </div>
+            <div class="documentation-intro-side">
+              <p>Modelo UML, clases, relaciones y casos de uso del Sistema Integral de Gestión y Venta de Boletos.</p>
+              <button class="button button-secondary" data-go="library">Abrir biblioteca <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+            </div>
+          </div>
+
+          <article class="doc-chapter" id="modelo-estatico">
+            <div class="doc-chapter-number">3.1</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Modelo UML</span>
+              <h2>Modelo estático</h2>
+              <p>El diagrama UML está compuesto por ocho clases organizadas con herencia, asociación y composición. Representa la estructura estática, atributos, métodos, multiplicidades y relaciones principales.</p>
+              <div class="model-features">
+                <span>Usuario es la clase abstracta raíz.</span>
+                <span>Comprador y Administrador heredan de Usuario.</span>
+                <span>Estadio se compone de Sectores.</span>
+                <span>Comprador adquiere Boletos.</span>
+                <span>Boleto se relaciona con Partido, Sector y Pago.</span>
+                <span>Los atributos son privados y los métodos públicos.</span>
+              </div>
+              <figure class="documentation-figure uml-figure" data-media-path="assets/images/diagrams/diagrama-clases-ticketfbf.png" data-media-title="Diagrama de clases TicketFBF" data-media-type="UML">
+                <img src="assets/images/diagrams/diagrama-clases-ticketfbf.png" alt="Diagrama de clases del sistema TicketFBF" loading="lazy">
+                <figcaption>Diagrama de clases, atributos, métodos y multiplicidades.</figcaption>
+                <button class="media-open" aria-label="Ampliar diagrama de clases"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+              </figure>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="diccionario-clases">
+            <div class="doc-chapter-number">3.2</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Atributos, métodos y visibilidad</span>
+              <h2>Diccionario de clases</h2>
+              <p>Fichas completas del diccionario de datos orientado a objetos. Selecciona cualquier imagen para ampliarla y consultar sus atributos, tipos, visibilidad, métodos y descripciones.</p>
+              <div class="dictionary-sheet-grid">
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-usuario.jpeg" data-media-title="Diccionario de la clase Usuario" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-usuario.jpeg" alt="Diccionario de datos de la clase Usuario" loading="lazy">
+                  <figcaption>Clase Usuario: identidad, credenciales, estado y operaciones de sesi?n.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Usuario"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-comprador.jpeg" data-media-title="Diccionario de la clase Comprador" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-comprador.jpeg" alt="Diccionario de datos de la clase Comprador" loading="lazy">
+                  <figcaption>Clase Comprador: datos personales, historial y operaciones de compra de boletos.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Comprador"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-administrador.jpeg" data-media-title="Diccionario de la clase Administrador" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-administrador.jpeg" alt="Diccionario de datos de la clase Administrador" loading="lazy">
+                  <figcaption>Clase Administrador: privilegios y operaciones institucionales del sistema.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Administrador"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-partido.jpeg" data-media-title="Diccionario de la clase Partido" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-partido.jpeg" alt="Diccionario de datos de la clase Partido" loading="lazy">
+                  <figcaption>Clase Partido: equipos, programación, estadio, aforo y estado del evento.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Partido"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-estadio.jpeg" data-media-title="Diccionario de la clase Estadio" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-estadio.jpeg" alt="Diccionario de datos de la clase Estadio" loading="lazy">
+                  <figcaption>Clase Estadio: ubicación, aforo, sectores y gestión de capacidad.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Estadio"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-sector.jpeg" data-media-title="Diccionario de la clase Sector" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-sector.jpeg" alt="Diccionario de datos de la clase Sector" loading="lazy">
+                  <figcaption>Clase Sector: capacidad, categoría, precio y disponibilidad de lugares.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Sector"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-boleto.jpeg" data-media-title="Diccionario de la clase Boleto" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-boleto.jpeg" alt="Diccionario de datos de la clase Boleto" loading="lazy">
+                  <figcaption>Clase Boleto: código QR, partido, sector, comprador y ciclo de vida.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Boleto"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <figure class="documentation-figure dictionary-sheet" data-media-path="assets/images/diccionario-datos/clase-pago.jpeg" data-media-title="Diccionario de la clase Pago" data-media-type="Diccionario de datos">
+                  <img src="assets/images/diccionario-datos/clase-pago.jpeg" alt="Diccionario de datos de la clase Pago" loading="lazy">
+                  <figcaption>Clase Pago: monto, método, referencia, estado y operaciones de transacción.</figcaption>
+                  <button class="media-open" aria-label="Ampliar diccionario de la clase Pago"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="relaciones-clases">
+            <div class="doc-chapter-number">3.3</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Herencia, asociación y composición</span>
+              <h2>Relaciones entre clases</h2>
+              <p>Tabla completa de relaciones, multiplicidades y responsabilidades entre las clases principales del sistema TicketFBF.</p>
+              <figure class="documentation-figure relationship-sheet" data-media-path="assets/images/diccionario-datos/relaciones-clases.jpeg" data-media-title="Relaciones entre clases" data-media-type="Diccionario de datos">
+                <img src="assets/images/diccionario-datos/relaciones-clases.jpeg" alt="Tabla de relaciones entre las clases del sistema TicketFBF" loading="lazy">
+                <figcaption>Herencias, asociaciones, composición y multiplicidades del modelo.</figcaption>
+                <button class="media-open" aria-label="Ampliar relaciones entre clases"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+              </figure>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="casos-negocio">
+            <div class="doc-chapter-number">3.4</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Actores y procesos</span>
+              <h2>Casos de uso de negocio</h2>
+              <p>Incluye al hincha, taquillero y dirección de competiciones con procesos como vender, devolver y verificar boletos, asignar puntos de venta y efectuar pagos.</p>
+              <div class="use-case-layout">
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/casos-negocio.png" data-media-title="Casos de uso de negocio" data-media-type="UML">
+                  <img src="assets/images/diagrams/casos-negocio.png" alt="Casos de uso de negocio TicketFBF" loading="lazy">
+                  <button class="media-open" aria-label="Ampliar casos de uso de negocio"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <div class="actor-list"><div><strong>Hincha</strong><span>Compra y devolución de boletos.</span></div><div><strong>Taquillero</strong><span>Venta presencial y verificación.</span></div><div><strong>Dirección de competiciones</strong><span>Definición y establecimiento del partido.</span></div><div><strong>Medios de pago</strong><span>Efectivo, tarjeta y transferencia QR.</span></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="doc-chapter" id="casos-sistema">
+            <div class="doc-chapter-number">3.5</div>
+            <div class="doc-chapter-content">
+              <span class="document-label">Funciones del sistema</span>
+              <h2>Casos de uso de sistema</h2>
+              <p>Representa las funcionalidades dentro del límite del sistema: consultar operaciones, comprar y devolver boletos, autenticar credenciales, generar boletos y consultar recaudación.</p>
+              <div class="use-case-layout">
+                <figure class="documentation-figure" data-media-path="assets/images/diagrams/casos-sistema.png" data-media-title="Casos de uso de sistema" data-media-type="UML">
+                  <img src="assets/images/diagrams/casos-sistema.png" alt="Casos de uso del sistema TicketFBF" loading="lazy">
+                  <button class="media-open" aria-label="Ampliar casos de uso de sistema"><svg class="icon"><use href="#icon-zoom"></use></svg></button>
+                </figure>
+                <div class="actor-list"><div><strong>Autenticación</strong><span>Validación de credenciales.</span></div><div><strong>Operaciones</strong><span>Compra, devolución y registro.</span></div><div><strong>Emisión</strong><span>Generación de boletos digitales.</span></div><div><strong>Gestión</strong><span>Definición de partidos y reportes.</span></div></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="page" id="library" data-title="Biblioteca visual">
+          <div class="library-header">
+            <div>
+              <div class="eyebrow"><span></span> Recursos</div>
+              <h1>Biblioteca visual</h1>
+              <p>El espacio para reunir fotografías, diagramas, diseños y elementos de identidad visual.</p>
+            </div>
+            <div class="folder-hint">
+              <svg class="icon"><use href="#icon-folder"></use></svg>
+              <span><strong>Carpeta principal</strong><code>assets/images/</code></span>
+            </div>
+          </div>
+
+          <div class="library-toolbar">
+            <div class="filter-buttons" id="mediaFilters">
+              <button class="active" data-filter="all">Todos</button>
+              <button data-filter="photo">Fotografías</button>
+              <button data-filter="diagram">Diagramas</button>
+              <button data-filter="document">Documentos</button>
+              <button data-filter="design">Diseños</button>
+              <button data-filter="logo">Logos</button>
+            </div>
+            <label class="library-search">
+              <svg class="icon"><use href="#icon-search"></use></svg>
+              <input id="mediaSearch" type="search" placeholder="Buscar recurso...">
+            </label>
+          </div>
+
+          <div class="media-grid" id="mediaGrid"></div>
+          <div class="empty-state" id="mediaEmpty">
+            <svg class="icon"><use href="#icon-images"></use></svg>
+            <h3>No hay recursos con ese filtro</h3>
+            <p>Prueba otra categoría o término de búsqueda.</p>
+          </div>
+
+          <article class="upload-guide">
+            <div>
+              <span class="document-label">Cómo agregar contenido</span>
+              <h2>Tus archivos, ordenados desde el inicio.</h2>
+            </div>
+            <ol>
+              <li><span>1</span><p>Guarda la imagen en <code>photos</code>, <code>diagrams</code>, <code>designs</code> o <code>logos</code>.</p></li>
+              <li><span>2</span><p>Agrega una entrada en <code>assets/js/media-library.js</code>.</p></li>
+              <li><span>3</span><p>Recarga el sitio. El filtro y el visor se actualizan automáticamente.</p></li>
+            </ol>
+          </article>
+        </section>

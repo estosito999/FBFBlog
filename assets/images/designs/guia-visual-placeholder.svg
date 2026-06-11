@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Plantilla de guía visual FBF</title>
+  <desc id="desc">Muestra de colores y tipografía para reemplazar por diseños institucionales.</desc>
+  <rect width="1200" height="800" fill="#f3f6f3"/>
+  <rect width="1200" height="250" fill="#071d16"/>
+  <circle cx="1040" cy="125" r="170" fill="#8fd14f" opacity=".18"/>
+  <text x="80" y="105" fill="#8fd14f" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">IDENTIDAD VISUAL</text>
+  <text x="80" y="175" fill="#fff" font-family="Arial, sans-serif" font-size="52" font-weight="700">Fútbol boliviano</text>
+  <text x="80" y="215" fill="#a9bdb5" font-family="Arial, sans-serif" font-size="22">Plantilla demostrativa para piezas y lineamientos gráficos.</text>
+  <g transform="translate(80 320)" font-family="Arial, sans-serif">
+    <text x="0" y="0" fill="#173025" font-size="18" font-weight="700" letter-spacing="3">PALETA PRINCIPAL</text>
+    <rect y="35" width="230" height="155" rx="18" fill="#071d16"/><text x="20" y="165" fill="#fff" font-size="20">Verde profundo</text>
+    <rect x="250" y="35" width="230" height="155" rx="18" fill="#167047"/><text x="270" y="165" fill="#fff" font-size="20">Verde FBF</text>
+    <rect x="500" y="35" width="230" height="155" rx="18" fill="#8fd14f"/><text x="520" y="165" fill="#173025" font-size="20">Verde cancha</text>
+    <rect x="750" y="35" width="230" height="155" rx="18" fill="#f2c94c"/><text x="770" y="165" fill="#173025" font-size="20">Acento nacional</text>
+    <text x="0" y="270" fill="#173025" font-size="18" font-weight="700" letter-spacing="3">TITULARES</text>
+    <text x="0" y="345" fill="#071d16" font-size="58" font-weight="700">Pasión que nos une</text>
+    <text x="0" y="405" fill="#607269" font-size="25">Documenta aquí composiciones, campañas y aplicaciones de marca.</text>
+  </g>
+</svg>

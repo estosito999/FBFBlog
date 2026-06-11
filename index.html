@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal editorial y documental de la Federación Boliviana de Fútbol.">
+  <meta name="theme-color" content="#071d16">
+  <title>FBF | Fútbol boliviano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-home" viewBox="0 0 24 24">
+      <path d="M3 11.5 12 4l9 7.5"></path><path d="M5.5 10.5V20h13v-9.5"></path><path d="M9.5 20v-6h5v6"></path>
+    </symbol>
+    <symbol id="icon-building" viewBox="0 0 24 24">
+      <path d="M4 21V7l8-4 8 4v14"></path><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M3 21h18"></path>
+    </symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+    </symbol>
+    <symbol id="icon-trophy" viewBox="0 0 24 24">
+      <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"></path><path d="M7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"></path>
+    </symbol>
+    <symbol id="icon-network" viewBox="0 0 24 24">
+      <rect x="8" y="3" width="8" height="5" rx="1"></rect><rect x="3" y="16" width="7" height="5" rx="1"></rect><rect x="14" y="16" width="7" height="5" rx="1"></rect><path d="M12 8v4M6.5 16v-4h11v4"></path>
+    </symbol>
+    <symbol id="icon-images" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="16" height="14" rx="2"></rect><path d="m3 15 4-4 4 4 2-2 6 6M15 9h.01"></path><path d="M7 5V3h14v14h-2"></path>
+    </symbol>
+    <symbol id="icon-news" viewBox="0 0 24 24">
+      <path d="M4 4h16v16H4z"></path><path d="M8 8h8M8 12h8M8 16h5"></path>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"></circle><path d="m10 8 6 4-6 4V8Z"></path>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path>
+    </symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"></path>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.41M17.66 6.34l1.41-1.41"></path>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M20.5 14.5A8 8 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"></path>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"></path>
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24">
+      <path d="m9 6 6 6-6 6"></path>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M15 4h5v5M10 14 20 4"></path><path d="M20 13v7H4V4h7"></path>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path>
+    </symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle>
+    </symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24">
+      <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="2.5"></circle>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24">
+      <path d="M4 5.5A3.5 3.5 0 0 1 7.5 2H20v17H7.5A3.5 3.5 0 0 0 4 22V5.5Z"></path><path d="M4 18.5A3.5 3.5 0 0 1 7.5 15H20"></path>
+    </symbol>
+    <symbol id="icon-folder" viewBox="0 0 24 24">
+      <path d="M3 6h7l2 2h9v11H3V6Z"></path>
+    </symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4M8 11h6M11 8v6"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="m6 6 12 12M18 6 6 18"></path>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle>
+    </symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+        <div class="brand-mark">
+          <img src="assets/images/logos/fbf-logo.png" alt="Escudo de la Federación Boliviana de Fútbol">
+        </div>
+        <div>
+          <span class="brand-kicker">Desde 1925</span>
+          <strong>Federación Boliviana<br>de Fútbol</strong>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <span class="nav-label">Portal</span>
+        <button class="nav-link active" data-page="home">
+          <svg class="icon"><use href="#icon-home"></use></svg>
+          <span>Inicio</span>
+        </button>
+
+        <div class="nav-group" data-nav-page="federation">
+          <button class="nav-link nav-parent" aria-expanded="false">
+            <svg class="icon"><use href="#icon-building"></use></svg>
+            <span>La Federación</span>
+            <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="nav-submenu">
+            <button data-page="federation" data-anchor="historia">Historia</button>
+            <button data-page="federation" data-anchor="identidad">Misión y valores</button>
+            <button data-page="federation" data-anchor="organizacion">Organización</button>
+          </div>
+        </div>
+
+        <button class="nav-link" data-page="teams">
+          <svg class="icon"><use href="#icon-users"></use></svg>
+          <span>Selecciones</span>
+        </button>
+        <button class="nav-link" data-page="tournaments">
+          <svg class="icon"><use href="#icon-trophy"></use></svg>
+          <span>Competiciones</span>
+        </button>
+
+        <span class="nav-label nav-label-spaced">Documentación</span>
+        <div class="nav-group nav-group-document" data-nav-page="theory">
+          <button class="nav-link nav-parent" aria-expanded="false">
+            <svg class="icon"><use href="#icon-book"></use></svg>
+            <span>Marco Teórico</span>
+            <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="nav-submenu">
+            <button data-page="theory" data-anchor="introduccion">Introducción</button>
+            <button data-page="theory" data-anchor="antecedentes">Antecedentes</button>
+            <button data-page="theory" data-anchor="planteamiento-problema">Planteamiento del problema</button>
+            <button data-page="theory" data-anchor="arbol-problema">Árbol de problema</button>
+            <button data-page="theory" data-anchor="formulacion-problema">Formulación del problema</button>
+            <button data-page="theory" data-anchor="proposito-estudio">Propósito del estudio</button>
+            <button data-page="theory" data-anchor="metodologia">Metodología</button>
+            <button data-page="theory" data-anchor="planificacion">Planificación</button>
+          </div>
+        </div>
+
+        <div class="nav-group nav-group-analysis" data-nav-page="analysis">
+          <button class="nav-link nav-parent" aria-expanded="false">
+            <svg class="icon"><use href="#icon-network"></use></svg>
+            <span>Análisis Estructurado</span>
+            <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="nav-submenu nav-submenu-structured">
+            <div class="nav-nested-group" data-model="ambiental">
+              <button class="nav-nested-parent" aria-expanded="false">
+                <span class="model-dot model-dot-environment"></span>
+                <span>Modelo Ambiental</span>
+                <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+              </button>
+              <div class="nav-nested-submenu">
+                <button data-page="analysis" data-anchor="declaracion-propositos">Declaración de Propósitos</button>
+                <button data-page="analysis" data-anchor="diagrama-contexto">Diagrama de Contexto</button>
+                <button data-page="analysis" data-anchor="lista-acontecimientos">Lista de Acontecimientos</button>
+              </div>
+            </div>
+
+            <div class="nav-nested-group" data-model="comportamiento">
+              <button class="nav-nested-parent" aria-expanded="false">
+                <span class="model-dot model-dot-behavior"></span>
+                <span>Modelo de Comportamiento</span>
+                <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+              </button>
+              <div class="nav-nested-submenu">
+                <button data-page="analysis" data-anchor="modelo-comportamiento">Descripción general</button>
+                <button data-page="analysis" data-anchor="dfd-nivel-0">DFD Nivel 0</button>
+                <button data-page="analysis" data-anchor="dfd-nivel-1">DFD Nivel 1</button>
+                <button data-page="analysis" data-anchor="procesos-dfd">Procesos 1.1 al 1.6</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-group nav-group-document" data-nav-page="objects">
+          <button class="nav-link nav-parent" aria-expanded="false">
+            <svg class="icon"><use href="#icon-target"></use></svg>
+            <span>Orientado a Objetos</span>
+            <svg class="nav-chevron"><use href="#icon-chevron"></use></svg>
+          </button>
+          <div class="nav-submenu">
+            <button data-page="objects" data-anchor="modelo-estatico">Modelo estático</button>
+            <button data-page="objects" data-anchor="diccionario-clases">Diccionario de clases</button>
+            <button data-page="objects" data-anchor="relaciones-clases">Relaciones entre clases</button>
+            <button data-page="objects" data-anchor="casos-negocio">Casos de uso de negocio</button>
+            <button data-page="objects" data-anchor="casos-sistema">Casos de uso de sistema</button>
+          </div>
+        </div>
+
+        <button class="nav-link" data-page="library">
+          <svg class="icon"><use href="#icon-images"></use></svg>
+          <span>Biblioteca visual</span>
+          <span class="nav-count" id="libraryCount">0</span>
+        </button>
+
+        <span class="nav-label nav-label-spaced">Actualidad</span>
+        <button class="nav-link" data-page="news">
+          <svg class="icon"><use href="#icon-news"></use></svg>
+          <span>Noticias</span>
+        </button>
+        <button class="nav-link" data-page="media">
+          <svg class="icon"><use href="#icon-play"></use></svg>
+          <span>Multimedia</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span>FBF Blog</span>
+        <span>v1.0</span>
+      </div>
+    </aside>
+
+    <button class="sidebar-backdrop" id="sidebarBackdrop" aria-label="Cerrar menú"></button>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="mobileMenu" aria-label="Abrir menú">
+          <svg class="icon"><use href="#icon-menu"></use></svg>
+        </button>
+
+        <div class="search-wrap">
+          <svg class="icon"><use href="#icon-search"></use></svg>
+          <input id="siteSearch" type="search" placeholder="Buscar noticias, selecciones o documentos..." autocomplete="off">
+          <kbd>Ctrl K</kbd>
+          <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="today">
+            <svg class="icon"><use href="#icon-calendar"></use></svg>
+            <span id="currentDate">Bolivia</span>
+          </div>
+          <button class="icon-button" id="themeToggle" aria-label="Cambiar tema">
+            <svg class="icon theme-sun"><use href="#icon-sun"></use></svg>
+            <svg class="icon theme-moon"><use href="#icon-moon"></use></svg>
+          </button>
+          <a class="ticket-button" href="https://fbf.com.bo/" target="_blank" rel="noreferrer">
+            Sitio oficial
+            <svg class="icon"><use href="#icon-external"></use></svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="page-container">
+        <section class="page active" id="home" data-title="Inicio">
+          <article class="hero">
+            <div class="hero-copy">
+              <div class="eyebrow light"><span></span> El corazón del fútbol boliviano</div>
+              <h1>Una historia que se juega <em>en todo el país.</em></h1>
+              <p>Información, memoria institucional y recursos visuales de la Federación Boliviana de Fútbol en un solo lugar.</p>
+              <div class="hero-actions">
+                <button class="button button-primary" data-go="news">Explorar noticias <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+                <button class="button button-ghost" data-go="library">Abrir biblioteca</button>
+              </div>
+            </div>
+            <div class="hero-visual" role="img" aria-label="Capacitación de árbitros bolivianos">
+              <div class="hero-score">
+                <span>FBF</span>
+                <strong>100</strong>
+                <small>años de historia</small>
+              </div>
+              <div class="hero-caption">
+                <span>Formación</span>
+                <strong>El crecimiento también se entrena</strong>
+              </div>
+            </div>
+          </article>
+
+          <div class="stats-strip">
+            <div class="stat"><strong>1925</strong><span>Año de fundación</span></div>
+            <div class="stat"><strong>1926</strong><span>Afiliación FIFA</span></div>
+            <div class="stat"><strong>9</strong><span>Departamentos</span></div>
+            <div class="stat"><strong>100</strong><span>Años de identidad</span></div>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow"><span></span> Actualidad</div>
+              <h2>El fútbol boliviano, hoy</h2>
+            </div>
+            <button class="text-link" data-go="news">Ver todas <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+          </div>
+
+          <div class="featured-news">
+            <article class="news-card news-card-large searchable" data-search="liga division profesional futbol boliviano patrocinador">
+              <div class="news-image">
+                <img src="assets/images/photos/liga-bolivia-2026.jpg" alt="Liga de la División Profesional del fútbol boliviano">
+                <span class="category-tag">División Profesional</span>
+              </div>
+              <div class="news-content">
+                <span class="news-date">Temporada 2026</span>
+                <h3>Bolivia vive el fútbol: una nueva etapa para la liga nacional</h3>
+                <p>La principal competición del país renueva su presencia y conecta a clubes e hinchas de toda Bolivia.</p>
+                <a href="https://fbf.com.bo/bolivia-vive-el-futbol-comienza-una-nueva-era-con-la-liga-1xbet-tv/" target="_blank" rel="noreferrer">Leer en FBF <svg class="icon"><use href="#icon-external"></use></svg></a>
+              </div>
+            </article>
+
+            <div class="news-stack">
+              <article class="news-card news-card-row searchable" data-search="arbitros capacitacion var fifa formacion">
+                <img src="assets/images/photos/seleccion-femenina-2026.jpeg" alt="Árbitros bolivianos en jornada de capacitación">
+                <div class="news-content">
+                  <span class="news-date">Formación • 2026</span>
+                  <h3>Árbitros bolivianos fortalecen sus herramientas de comunicación</h3>
+                  <button class="card-link" data-go="news">Ver resumen <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+                </div>
+              </article>
+              <article class="news-card news-card-row searchable" data-search="sub 16 desarrollo conmebol uefa jovenes">
+                <img src="assets/images/photos/desarrollo-fbf-2026.jpeg" alt="Copa Desarrollo Sub-16">
+                <div class="news-content">
+                  <span class="news-date">Desarrollo • 2026</span>
+                  <h3>Bolivia participa en una nueva experiencia internacional Sub-16</h3>
+                  <button class="card-link" data-go="news">Ver resumen <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="quick-grid">
+            <button class="quick-card" data-go="teams">
+              <span class="quick-icon"><svg class="icon"><use href="#icon-users"></use></svg></span>
+              <span><strong>Nuestras selecciones</strong><small>Absoluta, femenina, juveniles y playa</small></span>
+              <svg class="quick-arrow"><use href="#icon-arrow"></use></svg>
+            </button>
+            <button class="quick-card" data-go="tournaments">
+              <span class="quick-icon"><svg class="icon"><use href="#icon-trophy"></use></svg></span>
+              <span><strong>Competiciones</strong><small>Torneos, categorías y calendarios</small></span>
+              <svg class="quick-arrow"><use href="#icon-arrow"></use></svg>
+            </button>
+            <button class="quick-card" data-go="analysis">
+              <span class="quick-icon"><svg class="icon"><use href="#icon-network"></use></svg></span>
+              <span><strong>Documentación</strong><small>Procesos, estructura y modelos</small></span>
+              <svg class="quick-arrow"><use href="#icon-arrow"></use></svg>
+            </button>
+            <button class="quick-card" data-go="library">
+              <span class="quick-icon"><svg class="icon"><use href="#icon-folder"></use></svg></span>
+              <span><strong>Recursos visuales</strong><small>Fotos, diagramas, diseños y logos</small></span>
+              <svg class="quick-arrow"><use href="#icon-arrow"></use></svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="page" id="federation" data-title="La Federación">
+          <div class="page-hero compact-hero federation-hero">
+            <div>
+              <div class="eyebrow light"><span></span> Institución</div>
+              <h1>Un siglo al servicio del fútbol boliviano.</h1>
+              <p>Historia, propósito y organización de la entidad rectora del fútbol nacional.</p>
+            </div>
+            <img src="assets/images/logos/fbf-logo.png" alt="">
+          </div>
+
+          <article class="content-panel split-content" id="historia">
+            <div>
+              <div class="eyebrow"><span></span> Nuestra historia</div>
+              <h2>Desde 1925, una identidad que une</h2>
+            </div>
+            <div class="article-copy">
+              <p>La Federación Boliviana de Fútbol fue fundada el 12 de septiembre de 1925. Desde entonces organiza, regula y promueve el fútbol en sus diferentes categorías, representando al país ante FIFA y CONMEBOL.</p>
+              <p>Su trayectoria atraviesa generaciones, regiones y grandes momentos de la memoria deportiva nacional.</p>
+            </div>
+          </article>
+
+          <div class="timeline">
+            <div class="timeline-item"><span>1925</span><strong>Fundación de la FBF</strong><p>Nace la institución rectora del fútbol boliviano.</p></div>
+            <div class="timeline-item"><span>1926</span><strong>Ingreso a FIFA y CONMEBOL</strong><p>Bolivia se integra formalmente al fútbol internacional.</p></div>
+            <div class="timeline-item"><span>1963</span><strong>Campeones de América</strong><p>La selección conquista el mayor logro de su historia.</p></div>
+            <div class="timeline-item"><span>1994</span><strong>Bolivia en el Mundial</strong><p>La Verde vuelve a la máxima cita en Estados Unidos.</p></div>
+            <div class="timeline-item"><span>2025</span><strong>Centenario</strong><p>Cien años de pasión, compromiso e identidad nacional.</p></div>
+          </div>
+
+          <div class="values-grid" id="identidad">
+            <article class="value-card">
+              <span class="value-number">01</span>
+              <svg class="icon"><use href="#icon-target"></use></svg>
+              <h3>Misión</h3>
+              <p>Desarrollar el fútbol boliviano con integridad, inclusión y visión de largo plazo.</p>
+            </article>
+            <article class="value-card">
+              <span class="value-number">02</span>
+              <svg class="icon"><use href="#icon-eye"></use></svg>
+              <h3>Visión</h3>
+              <p>Construir una estructura competitiva que represente con orgullo al país en cada nivel.</p>
+            </article>
+            <article class="value-card">
+              <span class="value-number">03</span>
+              <svg class="icon"><use href="#icon-users"></use></svg>
+              <h3>Valores</h3>
+              <p>Unidad, transparencia, respeto, excelencia, juego limpio y compromiso nacional.</p>
+            </article>
+          </div>
+
+          <article class="content-panel" id="organizacion">
+            <div class="section-heading no-margin">
+              <div>
+                <div class="eyebrow"><span></span> Organización</div>
+                <h2>Estructura institucional</h2>
+              </div>
+            </div>
+            <div class="org-chart">
+              <div class="org-main">Congreso de la FBF</div>
+              <div class="org-line"></div>
+              <div class="org-row">
+                <div>Comité Ejecutivo</div>
+                <div>División Profesional</div>
+                <div>División Aficionados</div>
+                <div>Órganos jurisdiccionales</div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="page" id="teams" data-title="Selecciones">
+          <div class="page-intro">
+            <div>
+              <div class="eyebrow"><span></span> La Verde</div>
+              <h1>Un escudo. Todas nuestras selecciones.</h1>
+            </div>
+            <p>Representación nacional, formación de talentos y competencia internacional en todas las categorías.</p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card team-primary searchable" data-search="seleccion absoluta masculina la verde">
+              <div class="team-card-content">
+                <span>Selección</span><h2>Absoluta</h2>
+                <p>La máxima representación del fútbol boliviano.</p>
+                <a href="https://fbf.com.bo/selecciones/absoluta/" target="_blank" rel="noreferrer">Conocer más <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </article>
+            <article class="team-card team-female searchable" data-search="seleccion femenina mujeres la verde">
+              <div class="team-card-content">
+                <span>Selección</span><h2>Femenina</h2>
+                <p>Talento y crecimiento sostenido en cada categoría.</p>
+                <a href="https://fbf.com.bo/selecciones/bolivia-femenina/" target="_blank" rel="noreferrer">Conocer más <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </article>
+            <article class="team-card team-youth searchable" data-search="selecciones juveniles sub 20 sub 17 sub 16">
+              <div class="team-card-content">
+                <span>Proceso</span><h2>Juveniles</h2>
+                <p>El futuro se forma con competencia y acompañamiento.</p>
+                <button class="card-link" data-go="news">Ver novedades <svg class="icon"><use href="#icon-arrow"></use></svg></button>
+              </div>
+            </article>
+            <article class="team-card team-beach searchable" data-search="futbol playa seleccion">
+              <div class="team-card-content">
+                <span>Selección</span><h2>Fútbol playa</h2>
+                <p>Otra superficie, la misma bandera y pasión.</p>
+                <a href="https://fbf.com.bo/selecciones/futbol-playa/" target="_blank" rel="noreferrer">Conocer más <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </article>
+          </div>
+
+          <article class="callout-panel">
+            <div><span>Desarrollo deportivo</span><h2>Del primer entrenamiento a vestir la Verde.</h2></div>
+            <p>Una ruta de formación conectada entre asociaciones, clubes, torneos juveniles y selecciones nacionales.</p>
+            <button class="button button-dark" data-go="analysis">Ver modelo de desarrollo</button>
+          </article>
+        </section>
+
+        <section class="page" id="tournaments" data-title="Competiciones">
+          <div class="page-intro">
+            <div><div class="eyebrow"><span></span> Torneos</div><h1>La competencia que mueve al país.</h1></div>
+            <p>Un ecosistema que conecta el fútbol profesional, aficionado y formativo.</p>
+          </div>
+
+          <div class="tournament-feature">
+            <img src="assets/images/photos/liga-bolivia-2026.jpg" alt="División Profesional 2026">
+            <div>
+              <span class="category-tag">Temporada 2026</span>
+              <h2>Liga de la División Profesional</h2>
+              <p>Treinta fechas, partidos de ida y vuelta y dieciséis clubes compitiendo por el título nacional.</p>
+              <a class="button button-primary" href="https://fbf.com.bo/torneos/division-profesional/" target="_blank" rel="noreferrer">Visitar torneo <svg class="icon"><use href="#icon-external"></use></svg></a>
+            </div>
+          </div>
+
+          <div class="competition-grid">
+            <article><span>01</span><h3>Copa de la División Profesional</h3><p>Fase de grupos y rondas eliminatorias durante el segundo semestre.</p><div class="competition-meta">16 clubes <b>•</b> Nacional</div></article>
+            <article><span>02</span><h3>Copa Simón Bolívar</h3><p>La ruta competitiva del fútbol asociacionista hacia la máxima categoría.</p><div class="competition-meta">Aficionados <b>•</b> Ascenso</div></article>
+            <article><span>03</span><h3>Liga Nacional Sub-19</h3><p>Competencia de alto nivel para fortalecer la transición juvenil.</p><div class="competition-meta">Formativo <b>•</b> Nacional</div></article>
+            <article><span>04</span><h3>Liga Nacional Sub-16</h3><p>Experiencia competitiva temprana para el talento de las regiones.</p><div class="competition-meta">Desarrollo <b>•</b> Nacional</div></article>
+          </div>
+        </section>
+
+        <div data-html-module="modules/documentacion.html" aria-live="polite"></div>
+        <div data-html-module="modules/actualidad.html" aria-live="polite"></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visor de imagen">
+    <div class="lightbox-top">
+      <div><span id="lightboxType">Recurso visual</span><strong id="lightboxTitle">Imagen</strong></div>
+      <div class="lightbox-actions">
+        <button id="zoomOut" aria-label="Alejar">−</button>
+        <span id="zoomLabel">100%</span>
+        <button id="zoomIn" aria-label="Acercar">+</button>
+        <button id="zoomReset" aria-label="Restablecer zoom">1:1</button>
+        <button id="lightboxClose" aria-label="Cerrar"><svg class="icon"><use href="#icon-close"></use></svg></button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImage" src="" alt="">
+    </div>
+  </div>
+
+  <div class="document-modal" id="documentModal" aria-hidden="true">
+    <div class="document-modal-card">
+      <button class="modal-close" id="documentClose" aria-label="Cerrar"><svg class="icon"><use href="#icon-close"></use></svg></button>
+      <span class="document-label">Documento demostrativo</span>
+      <h2 id="documentTitle">Documento</h2>
+      <p>Esta sección está preparada para enlazar archivos PDF, reglamentos, informes o páginas documentales propias.</p>
+      <code>assets/documents/</code>
+      <button class="button button-primary" data-go="library">Ver estructura de recursos</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="assets/js/media-library.js"></script>
+  <script>
+    (async () => {
+      const moduleSlots = [...document.querySelectorAll("[data-html-module]")];
+
+      try {
+        for (const slot of moduleSlots) {
+          const response = await fetch(slot.dataset.htmlModule);
+          if (!response.ok) {
+            throw new Error(`No se pudo cargar ${slot.dataset.htmlModule}`);
+          }
+
+          const template = document.createElement("template");
+          template.innerHTML = await response.text();
+          slot.replaceWith(template.content);
+        }
+
+        const appScript = document.createElement("script");
+        appScript.src = "assets/js/app.js";
+        document.body.appendChild(appScript);
+      } catch (error) {
+        console.error(error);
+        moduleSlots.forEach((slot) => {
+          if (!slot.isConnected) return;
+          slot.innerHTML = "<p class=\"module-error\">No se pudo cargar esta sección. Ejecuta el sitio desde un servidor local.</p>";
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

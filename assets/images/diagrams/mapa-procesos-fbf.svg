@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa demostrativo de procesos FBF</title>
+  <desc id="desc">Diagrama de procesos estratégicos, misionales y de soporte de la Federación Boliviana de Fútbol.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#071d16"/>
+      <stop offset="1" stop-color="#0b3928"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#00110c" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="850" fill="#edf3ef"/>
+  <rect x="40" y="40" width="1320" height="770" rx="34" fill="url(#bg)" filter="url(#shadow)"/>
+  <text x="100" y="120" fill="#8fd14f" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="4">FEDERACIÓN BOLIVIANA DE FÚTBOL</text>
+  <text x="100" y="175" fill="#fff" font-family="Arial, sans-serif" font-size="42" font-weight="700">Mapa demostrativo de procesos</text>
+  <text x="100" y="215" fill="#a9bdb5" font-family="Arial, sans-serif" font-size="20">Plantilla editable para reemplazar con el modelo institucional definitivo.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="100" y="275" width="1200" height="120" rx="24" fill="#174c39"/>
+    <text x="135" y="320" fill="#8fd14f" font-size="17" font-weight="700" letter-spacing="2">PROCESOS ESTRATÉGICOS</text>
+    <g fill="#fff" font-size="23" font-weight="700">
+      <rect x="135" y="340" width="315" height="40" rx="10" fill="#21644a"/><text x="175" y="368">Gobierno institucional</text>
+      <rect x="475" y="340" width="315" height="40" rx="10" fill="#21644a"/><text x="545" y="368">Planificación</text>
+      <rect x="815" y="340" width="450" height="40" rx="10" fill="#21644a"/><text x="920" y="368">Integridad y control</text>
+    </g>
+
+    <rect x="100" y="420" width="1200" height="185" rx="24" fill="#8fd14f"/>
+    <text x="135" y="465" fill="#123426" font-size="17" font-weight="700" letter-spacing="2">PROCESOS MISIONALES</text>
+    <g fill="#09281d">
+      <rect x="135" y="490" width="255" height="80" rx="16" fill="#fff"/>
+      <text x="180" y="538" font-size="24" font-weight="700">Selecciones</text>
+      <rect x="415" y="490" width="255" height="80" rx="16" fill="#fff"/>
+      <text x="455" y="538" font-size="24" font-weight="700">Competiciones</text>
+      <rect x="695" y="490" width="255" height="80" rx="16" fill="#fff"/>
+      <text x="750" y="538" font-size="24" font-weight="700">Desarrollo</text>
+      <rect x="975" y="490" width="290" height="80" rx="16" fill="#fff"/>
+      <text x="1065" y="538" font-size="24" font-weight="700">Arbitraje</text>
+    </g>
+
+    <rect x="100" y="630" width="1200" height="120" rx="24" fill="#103628"/>
+    <text x="135" y="675" fill="#8fd14f" font-size="17" font-weight="700" letter-spacing="2">PROCESOS DE SOPORTE</text>
+    <g fill="#fff" font-size="23" font-weight="700">
+      <text x="150" y="720">Administración</text><circle cx="360" cy="711" r="4" fill="#8fd14f"/>
+      <text x="405" y="720">Comunicación</text><circle cx="610" cy="711" r="4" fill="#8fd14f"/>
+      <text x="655" y="720">Tecnología</text><circle cx="810" cy="711" r="4" fill="#8fd14f"/>
+      <text x="855" y="720">Infraestructura</text><circle cx="1060" cy="711" r="4" fill="#8fd14f"/>
+      <text x="1100" y="720">Finanzas</text>
+    </g>
+  </g>
+</svg>
